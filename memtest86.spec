@@ -6,7 +6,7 @@
 
 Summary:	A stand alone memory test for x86 and AArch64 systems
 Name:		memtest86+
-Version:	9.00
+Version:	9.10
 Release:	1
 License:	GPLv2
 Group:		System/Kernel and hardware
